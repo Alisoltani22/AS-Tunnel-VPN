@@ -20,3 +20,4 @@ Previous (v2.3):
 - Native OpenVPN is arm64-v8a only.
 
 Android Studio: open the TunnelBearVPN folder and build the app module.
+CodeRabbit integration test
