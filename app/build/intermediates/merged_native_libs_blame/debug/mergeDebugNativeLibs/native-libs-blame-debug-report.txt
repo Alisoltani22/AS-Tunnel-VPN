@@ -1,0 +1,7 @@
+lib/arm64-v8a/libgojni.so->Project
+lib/arm64-v8a/libhev-socks5-tunnel.so->Project
+lib/arm64-v8a/libmlmopenvpn.so->Project
+lib/arm64-v8a/liburgojni.so->Project
+lib/armeabi-v7a/libhev-socks5-tunnel.so->Project
+lib/armeabi-v7a/libmlmopenvpn.so->Project
+lib/armeabi-v7a/liburgojni.so->Project

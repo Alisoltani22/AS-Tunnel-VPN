@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Monochrome TunnelBear head silhouette for Android Quick Settings / Control Center -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M12,5.0C13.6,5.0 14.9,5.35 15.8,5.9C16.5,4.0 18.8,3.1 20.4,4.5C21.8,5.8 21.3,8.1 19.6,9.2C20.3,10.5 20.6,12.0 20.5,13.6C20.2,18.2 16.8,21.2 12,21.2C7.2,21.2 3.8,18.2 3.5,13.6C3.4,12.0 3.7,10.5 4.4,9.2C2.7,8.1 2.2,5.8 3.6,4.5C5.2,3.1 7.5,4.0 8.2,5.9C9.1,5.35 10.4,5.0 12,5.0ZM6.0,4.9A1.35,1.35 0 1,0 6.0,7.6A1.35,1.35 0 1,0 6.0,4.9ZM18.0,4.9A1.35,1.35 0 1,0 18.0,7.6A1.35,1.35 0 1,0 18.0,4.9ZM8.5,10.1A1.25,1.25 0 1,0 8.5,12.6A1.25,1.25 0 1,0 8.5,10.1ZM15.5,10.1A1.25,1.25 0 1,0 15.5,12.6A1.25,1.25 0 1,0 15.5,10.1ZM12,13.6A4.1,2.75 0 1,0 12,19.1A4.1,2.75 0 1,0 12,13.6ZM10.35,14.55L13.65,14.55L12.0,16.55Z" />
+</vector>

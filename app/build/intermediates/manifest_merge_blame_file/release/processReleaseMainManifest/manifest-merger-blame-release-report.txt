@@ -1,0 +1,448 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.tbvpn.openvpn"
+4    android:versionCode="7"
+5    android:versionName="2.7" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:5:5-67
+11-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:6:5-79
+12-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:7:5-76
+13-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:7:22-73
+14    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+14-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:8:5-81
+14-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:8:22-78
+15    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+15-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:9:5-79
+15-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:9:22-76
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+16-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:10:5-77
+16-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:10:22-74
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+17-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:11:5-89
+17-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:11:22-86
+18    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+18-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:12:5-77
+18-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:12:22-74
+19    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+19-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:13:5-95
+19-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:13:22-92
+20
+21    <!-- Lets the per-app screen list the launchable apps without the QUERY_ALL_PACKAGES permission. -->
+22    <queries>
+22-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:16:5-21:15
+23        <intent>
+23-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:17:9-20:18
+24            <action android:name="android.intent.action.MAIN" />
+24-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:18:13-65
+24-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:18:21-62
+25
+26            <category android:name="android.intent.category.LAUNCHER" />
+26-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:19:13-73
+26-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:19:23-70
+27        </intent>
+28    </queries>
+29
+30    <permission
+30-->[androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\d9feebde8810c7fe4b995f32bac608a3\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+31        android:name="com.tbvpn.openvpn.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+31-->[androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\d9feebde8810c7fe4b995f32bac608a3\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+32        android:protectionLevel="signature" />
+32-->[androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\d9feebde8810c7fe4b995f32bac608a3\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+33
+34    <uses-permission android:name="com.tbvpn.openvpn.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+34-->[androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\d9feebde8810c7fe4b995f32bac608a3\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+34-->[androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\d9feebde8810c7fe4b995f32bac608a3\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+35
+36    <application
+36-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:23:5-161:19
+37        android:allowBackup="false"
+37-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:24:9-36
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\d9feebde8810c7fe4b995f32bac608a3\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+39        android:dataExtractionRules="@xml/data_extraction_rules"
+39-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:26:9-65
+40        android:extractNativeLibs="true"
+40-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:34:9-41
+41        android:fullBackupContent="false"
+41-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:25:9-42
+42        android:icon="@mipmap/ic_launcher"
+42-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:29:9-43
+43        android:label="@string/app_name"
+43-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:31:9-41
+44        android:networkSecurityConfig="@xml/network_security_config"
+44-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:27:9-69
+45        android:roundIcon="@mipmap/ic_launcher_round"
+45-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:30:9-54
+46        android:supportsRtl="true"
+46-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:32:9-35
+47        android:theme="@style/Theme.TBVpn"
+47-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:33:9-43
+48        android:usesCleartextTraffic="false" >
+48-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:28:9-45
+49        <activity
+49-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:36:9-48:20
+50            android:name="com.mlmvpn.scanner.MainActivity"
+50-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:37:13-59
+51            android:exported="true"
+51-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:38:13-36
+52            android:launchMode="singleTop"
+52-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:39:13-43
+53            android:windowSoftInputMode="adjustResize" >
+53-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:40:13-55
+54            <intent-filter>
+54-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:41:13-44:29
+55                <action android:name="android.intent.action.MAIN" />
+55-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:18:13-65
+55-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:18:21-62
+56
+57                <category android:name="android.intent.category.LAUNCHER" />
+57-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:19:13-73
+57-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:19:23-70
+58            </intent-filter>
+59            <intent-filter>
+59-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:45:13-47:29
+60                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
+60-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:46:17-99
+60-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:46:25-96
+61            </intent-filter>
+62        </activity>
+63
+64        <service
+64-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:50:9-61:19
+65            android:name="com.mlmvpn.scanner.openvpn.OpenVpnService"
+65-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:51:13-69
+66            android:exported="false"
+66-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:52:13-37
+67            android:foregroundServiceType="specialUse"
+67-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:54:13-55
+68            android:permission="android.permission.BIND_VPN_SERVICE" >
+68-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:53:13-69
+69            <property
+69-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:55:13-57:68
+70                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+70-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:56:17-76
+71                android:value="OpenVPN encrypted network tunnel" />
+71-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:57:17-65
+72
+73            <intent-filter>
+73-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:58:13-60:29
+74                <action android:name="android.net.VpnService" />
+74-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:59:17-65
+74-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:59:25-62
+75            </intent-filter>
+76        </service>
+77        <service
+77-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:63:9-74:19
+78            android:name="com.mlmvpn.scanner.openvpn.DnsVpnService"
+78-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:64:13-68
+79            android:exported="false"
+79-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:65:13-37
+80            android:foregroundServiceType="specialUse"
+80-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:67:13-55
+81            android:permission="android.permission.BIND_VPN_SERVICE" >
+81-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:66:13-69
+82            <property
+82-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:55:13-57:68
+83                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+83-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:56:17-76
+84                android:value="Local DNS over VPN tunnel filter" />
+84-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:57:17-65
+85
+86            <intent-filter>
+86-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:58:13-60:29
+87                <action android:name="android.net.VpnService" />
+87-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:59:17-65
+87-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:59:25-62
+88            </intent-filter>
+89        </service>
+90        <service
+90-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:76:9-87:19
+91            android:name="com.mlmvpn.scanner.mozilla.MozillaVpnService"
+91-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:77:13-72
+92            android:exported="false"
+92-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:78:13-37
+93            android:foregroundServiceType="specialUse"
+93-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:80:13-55
+94            android:permission="android.permission.BIND_VPN_SERVICE" >
+94-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:79:13-69
+95            <property
+95-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:55:13-57:68
+96                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+96-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:56:17-76
+97                android:value="Mozilla Firefox VPN encrypted network tunnel" />
+97-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:57:17-65
+98
+99            <intent-filter>
+99-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:58:13-60:29
+100                <action android:name="android.net.VpnService" />
+100-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:59:17-65
+100-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:59:25-62
+101            </intent-filter>
+102        </service>
+103
+104        <!-- Control-center (Quick Settings) button: smart connect / disconnect -->
+105        <service
+105-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:90:9-100:19
+106            android:name="com.mlmvpn.scanner.quick.VpnTileService"
+106-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:91:13-67
+107            android:exported="true"
+107-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:92:13-36
+108            android:icon="@drawable/ic_qs_tile_tunnelbear"
+108-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:93:13-59
+109            android:label="TunnelBear AS"
+109-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:94:13-42
+110            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE" >
+110-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:95:13-77
+111            <intent-filter>
+111-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:96:13-98:29
+112                <action android:name="android.service.quicksettings.action.QS_TILE" />
+112-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:97:17-87
+112-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:97:25-84
+113            </intent-filter>
+114
+115            <meta-data
+115-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:13-108
+116                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+116-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:24-84
+117                android:value="true" />
+117-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:85-105
+118        </service>
+119
+120        <!-- Dedicated Control-center (Quick Settings) button for Mozilla VPN -->
+121        <service
+121-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:103:9-113:19
+122            android:name="com.mlmvpn.scanner.quick.MozillaTileService"
+122-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:104:13-71
+123            android:exported="true"
+123-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:105:13-36
+124            android:icon="@drawable/ic_qs_tile_as"
+124-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:106:13-51
+125            android:label="Mozilla AS"
+125-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:107:13-39
+126            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE" >
+126-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:108:13-77
+127            <intent-filter>
+127-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:96:13-98:29
+128                <action android:name="android.service.quicksettings.action.QS_TILE" />
+128-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:97:17-87
+128-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:97:25-84
+129            </intent-filter>
+130
+131            <meta-data
+131-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:13-108
+132                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+132-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:24-84
+133                android:value="true" />
+133-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:85-105
+134        </service>
+135
+136        <!-- Isolated :urnetwork process hosting liburgojni.so (Go runtime collision guard) -->
+137        <service
+137-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:116:9-119:44
+138            android:name="com.mlmvpn.scanner.urnetwork.UrnetworkCoreService"
+138-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:117:13-77
+139            android:exported="false"
+139-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:118:13-37
+140            android:process=":urnetwork" />
+140-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:119:13-41
+141        <service
+141-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:121:9-133:19
+142            android:name="com.mlmvpn.scanner.urnetwork.UrnetworkVpnService"
+142-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:122:13-76
+143            android:exported="false"
+143-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:123:13-37
+144            android:foregroundServiceType="specialUse"
+144-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:126:13-55
+145            android:permission="android.permission.BIND_VPN_SERVICE"
+145-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:125:13-69
+146            android:process=":urnetwork" >
+146-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:124:13-41
+147            <property
+147-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:55:13-57:68
+148                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+148-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:56:17-76
+149                android:value="URnetwork decentralized P2P encrypted network tunnel" />
+149-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:57:17-65
+150
+151            <intent-filter>
+151-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:58:13-60:29
+152                <action android:name="android.net.VpnService" />
+152-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:59:17-65
+152-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:59:25-62
+153            </intent-filter>
+154        </service>
+155
+156        <!-- Dedicated Control-center (Quick Settings) button for URnetwork VPN -->
+157        <service
+157-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:136:9-146:19
+158            android:name="com.mlmvpn.scanner.quick.UrnetworkTileService"
+158-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:137:13-73
+159            android:exported="true"
+159-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:138:13-36
+160            android:icon="@drawable/ic_qs_tile_as"
+160-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:139:13-51
+161            android:label="URnetwork AS"
+161-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:140:13-41
+162            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE" >
+162-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:141:13-77
+163            <intent-filter>
+163-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:96:13-98:29
+164                <action android:name="android.service.quicksettings.action.QS_TILE" />
+164-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:97:17-87
+164-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:97:25-84
+165            </intent-filter>
+166
+167            <meta-data
+167-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:13-108
+168                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+168-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:24-84
+169                android:value="true" />
+169-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:85-105
+170        </service>
+171
+172        <!-- Dedicated Control-center (Quick Settings) button for Windscribe VPN -->
+173        <service
+173-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:149:9-159:19
+174            android:name="com.mlmvpn.scanner.quick.WindscribeTileService"
+174-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:150:13-74
+175            android:exported="true"
+175-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:151:13-36
+176            android:icon="@drawable/ic_qs_tile_as"
+176-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:152:13-51
+177            android:label="Windscribe AS"
+177-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:153:13-42
+178            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE" >
+178-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:154:13-77
+179            <intent-filter>
+179-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:96:13-98:29
+180                <action android:name="android.service.quicksettings.action.QS_TILE" />
+180-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:97:17-87
+180-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:97:25-84
+181            </intent-filter>
+182
+183            <meta-data
+183-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:13-108
+184                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+184-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:24-84
+185                android:value="true" />
+185-->E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:99:85-105
+186        </service>
+187
+188        <activity
+188-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\0e05bb9dcf15f04bd14bd71b5551eab5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+189            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+189-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\0e05bb9dcf15f04bd14bd71b5551eab5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+190            android:excludeFromRecents="true"
+190-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\0e05bb9dcf15f04bd14bd71b5551eab5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+191            android:exported="false"
+191-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\0e05bb9dcf15f04bd14bd71b5551eab5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+192            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+192-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\0e05bb9dcf15f04bd14bd71b5551eab5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+193        <!--
+194            Service handling Google Sign-In user revocation. For apps that do not integrate with
+195            Google Sign-In, this service will never be started.
+196        -->
+197        <service
+197-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\0e05bb9dcf15f04bd14bd71b5551eab5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+198            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+198-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\0e05bb9dcf15f04bd14bd71b5551eab5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+199            android:exported="true"
+199-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\0e05bb9dcf15f04bd14bd71b5551eab5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+200            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+200-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\0e05bb9dcf15f04bd14bd71b5551eab5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+201            android:visibleToInstantApps="true" />
+201-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\0e05bb9dcf15f04bd14bd71b5551eab5\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+202
+203        <activity
+203-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\91f5326fb69767da9c20b5832d31e24d\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+204            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+204-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\91f5326fb69767da9c20b5832d31e24d\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+205            android:exported="false"
+205-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\91f5326fb69767da9c20b5832d31e24d\transformed\play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+206            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+206-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\91f5326fb69767da9c20b5832d31e24d\transformed\play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+207
+208        <meta-data
+208-->[com.google.android.gms:play-services-basement:18.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\ca066ff2ff03e1f9ba955318e1cd1ba2\transformed\play-services-basement-18.2.0\AndroidManifest.xml:21:9-23:69
+209            android:name="com.google.android.gms.version"
+209-->[com.google.android.gms:play-services-basement:18.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\ca066ff2ff03e1f9ba955318e1cd1ba2\transformed\play-services-basement-18.2.0\AndroidManifest.xml:22:13-58
+210            android:value="@integer/google_play_services_version" />
+210-->[com.google.android.gms:play-services-basement:18.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\ca066ff2ff03e1f9ba955318e1cd1ba2\transformed\play-services-basement-18.2.0\AndroidManifest.xml:23:13-66
+211
+212        <provider
+212-->[androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\56486310f8f89fdfd947417ca96ff99a\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+213            android:name="androidx.startup.InitializationProvider"
+213-->[androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\56486310f8f89fdfd947417ca96ff99a\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+214            android:authorities="com.tbvpn.openvpn.androidx-startup"
+214-->[androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\56486310f8f89fdfd947417ca96ff99a\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+215            android:exported="false" >
+215-->[androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\56486310f8f89fdfd947417ca96ff99a\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+216            <meta-data
+216-->[androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\56486310f8f89fdfd947417ca96ff99a\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+217                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+217-->[androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\56486310f8f89fdfd947417ca96ff99a\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+218                android:value="androidx.startup" />
+218-->[androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\56486310f8f89fdfd947417ca96ff99a\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+219            <meta-data
+219-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\371667ccba263de5b25a9439cd86d613\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+220                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+220-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\371667ccba263de5b25a9439cd86d613\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+221                android:value="androidx.startup" />
+221-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\371667ccba263de5b25a9439cd86d613\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+222            <meta-data
+222-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+223                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+223-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+224                android:value="androidx.startup" />
+224-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+225        </provider>
+226
+227        <receiver
+227-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+228            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+228-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+229            android:directBootAware="false"
+229-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+230            android:enabled="true"
+230-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+231            android:exported="true"
+231-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+232            android:permission="android.permission.DUMP" >
+232-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+233            <intent-filter>
+233-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+234                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+234-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+234-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+235            </intent-filter>
+236            <intent-filter>
+236-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+237                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+237-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+237-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+238            </intent-filter>
+239            <intent-filter>
+239-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+240                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+240-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+240-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+241            </intent-filter>
+242            <intent-filter>
+242-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+243                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+243-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+243-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\8.13\transforms\9db5ecce5cf5762840179fb15d73ade3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+244            </intent-filter>
+245        </receiver>
+246    </application>
+247
+248</manifest>

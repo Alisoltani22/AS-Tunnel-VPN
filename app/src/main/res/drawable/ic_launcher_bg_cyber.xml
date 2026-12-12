@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep Cyber Obsidian Gradient Backdrop -->
+    <path android:pathData="M0,0 L108,0 L108,108 L0,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="48"
+                android:gradientRadius="82">
+                <item android:offset="0.0" android:color="#102C52" />
+                <item android:offset="0.52" android:color="#08162D" />
+                <item android:offset="1.0" android:color="#040812" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Diagonal Cyber Beam Glow -->
+    <path android:pathData="M0,18 L108,0 L108,58 L0,76 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="18"
+                android:endX="108"
+                android:endY="58">
+                <item android:offset="0.0" android:color="#1F22D3EE" />
+                <item android:offset="0.5" android:color="#143B82F6" />
+                <item android:offset="1.0" android:color="#1A34D399" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle Cyber Grid Crosshairs -->
+    <path
+        android:pathData="M54,8 L54,100 M8,54 L100,54 M16,16 L92,92 M92,16 L16,92"
+        android:strokeWidth="0.6"
+        android:strokeColor="#2238BDF8" />
+
+    <!-- Concentric Orbital Rings -->
+    <path
+        android:pathData="M54,54m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0"
+        android:strokeWidth="1.0"
+        android:strokeColor="#2622D3EE"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M54,54m-31,0a31,31 0,1 1,62 0a31,31 0,1 1,-62 0"
+        android:strokeWidth="0.9"
+        android:strokeColor="#2634D399"
+        android:fillColor="#00000000" />
+</vector>

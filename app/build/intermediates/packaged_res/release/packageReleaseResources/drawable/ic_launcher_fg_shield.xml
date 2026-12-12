@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Neon Hex Halo within Safe Zone (20..88) -->
+    <path
+        android:pathData="M54,19 L80,29.5 L80,52 C80,69.5 68.5,82.5 54,89 C39.5,82.5 28,69.5 28,52 L28,29.5 Z"
+        android:strokeWidth="2.4"
+        android:strokeColor="#4D22D3EE"
+        android:fillColor="#180EA5E9" />
+
+    <!-- Primary Faceted Shield Body -->
+    <path android:pathData="M54,21.5 L77.5,31 L77.5,52 C77.5,67.5 67.2,79.5 54,85.5 C40.8,79.5 30.5,67.5 30.5,52 L30.5,31 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="31"
+                android:startY="22"
+                android:endX="77"
+                android:endY="85">
+                <item android:offset="0.0" android:color="#0E4A6F" />
+                <item android:offset="0.45" android:color="#0D284D" />
+                <item android:offset="1.0" android:color="#061226" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Dual-Facet Specular Lighting -->
+    <path
+        android:pathData="M54,21.5 L77.5,31 L77.5,52 C77.5,67.5 67.2,79.5 54,85.5 Z"
+        android:fillColor="#2438BDF8" />
+
+    <!-- Luminous Neon Shield Rim -->
+    <path
+        android:pathData="M54,21.5 L77.5,31 L77.5,52 C77.5,67.5 67.2,79.5 54,85.5 C40.8,79.5 30.5,67.5 30.5,52 L30.5,31 Z"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="30"
+                android:startY="22"
+                android:endX="78"
+                android:endY="85">
+                <item android:offset="0.0" android:color="#67E8F9" />
+                <item android:offset="0.5" android:color="#22D3EE" />
+                <item android:offset="1.0" android:color="#34D399" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Cyber Tunnel Core Ring -->
+    <path
+        android:pathData="M54,53m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0"
+        android:strokeWidth="1.6"
+        android:strokeColor="#8022D3EE"
+        android:fillColor="#260891B2" />
+
+    <!-- Inner Hex Frame -->
+    <path
+        android:pathData="M54,32 L68.5,39 L68.5,54 C68.5,63.8 62.2,71.8 54,75.8 C45.8,71.8 39.5,63.8 39.5,54 L39.5,39 Z"
+        android:strokeWidth="1.4"
+        android:strokeColor="#8834D399"
+        android:fillColor="#00000000" />
+
+    <!-- Crisp Glowing Tunnel Bolt Emblem -->
+    <path android:pathData="M58,36 L44.2,54.8 L52.6,54.8 L49.6,72 L63.8,52 L55,52 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="44"
+                android:startY="36"
+                android:endX="63"
+                android:endY="72">
+                <item android:offset="0.0" android:color="#ECFEFF" />
+                <item android:offset="0.45" android:color="#22D3EE" />
+                <item android:offset="1.0" android:color="#34D399" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top & Side Telemetry Nodes -->
+    <path
+        android:pathData="M54,27.5m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"
+        android:fillColor="#A5F3FC" />
+    <path
+        android:pathData="M35.5,41.5m-1.5,0a1.5,1.5 0,1 1,3 0a1.5,1.5 0,1 1,-3 0"
+        android:fillColor="#67E8F9" />
+    <path
+        android:pathData="M72.5,41.5m-1.5,0a1.5,1.5 0,1 1,3 0a1.5,1.5 0,1 1,-3 0"
+        android:fillColor="#6EE7B7" />
+</vector>

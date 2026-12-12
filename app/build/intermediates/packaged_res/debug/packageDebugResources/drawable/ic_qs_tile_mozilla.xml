@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Monochrome Mozilla / Firefox VPN fox-swirl & encrypted shield icon for Android Quick Settings -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M15.4,4.5L19.6,2.4L20.5,7.4C21.5,11.6 20.5,16.4 17.5,19.2C14.8,21.7 10.6,22.2 7.2,20.5C3.9,18.8 2.2,15.1 2.9,11.1C3.5,7.6 5.9,4.5 9.2,3.4C9.8,3.2 10.4,3.4 10.1,4.0C8.2,5.6 6.7,8.1 6.5,11.0C6.2,14.8 8.7,18.2 12.2,18.3C15.5,18.4 17.8,15.6 17.7,11.6C17.6,9.5 16.9,7.6 15.7,6.0L15.4,4.5Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M12.0,7.5L15.7,9.0V11.8C15.7,13.9 14.1,15.5 12.0,16.2C9.9,15.5 8.3,13.9 8.3,11.8V9.0L12.0,7.5ZM12.0,9.6A1.15,1.15 0 1,0 12.0,11.9A1.15,1.15 0 1,0 12.0,9.6ZM11.35,11.7H12.65L13.0,14.1H11.0L11.35,11.7Z" />
+</vector>

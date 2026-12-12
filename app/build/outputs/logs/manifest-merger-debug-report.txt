@@ -1,0 +1,571 @@
+-- Merging decision tree log ---
+manifest
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:2:1-161:12
+INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:2:1-161:12
+INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:2:1-161:12
+INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:2:1-161:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9feefac9f072ccdd5edffe24a3c6a14f\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\388df158e372e4a505d595f7adc95f07\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.webkit:webkit:1.11.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\976fbf3d7c716102ffe4a4388403ac51\transformed\webkit-1.11.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\bd563a736bfdc9816b26559eb9ce44ea\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\38b68de0f13cebeb4f29197100e4c5f7\transformed\play-services-auth-api-phone-18.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7a6272de5c6b797007e46159a5995723\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\54058f280685b1ed1ff9a92ec93c136f\transformed\play-services-fido-20.0.1\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\daa09fe16d081b39e982df2733c2b08e\transformed\play-services-base-18.0.1\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f5dba3601a0cb77e45077be592afced6\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\82f443d4ec4b2bc83d77907e26241e60\transformed\play-services-basement-18.2.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\298315819f23550fd0ed660bc9dfb166\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\a9ce5ea914e8d7053954d8a3f549db81\transformed\material3-1.1.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\d5c9a5497bf231eacfca7cc5c08b4e88\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\5a7c17c8b8137c7fd8807b73af7910a2\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\5be453ce28734a2e4d5d8619ac0a340e\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e40f18ff7c769e5a710d3ba96fc5c827\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\51fc93f3a6c5e9b7b27b1ddf26b7099e\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f42d3a21cef900dfbfa8428e143a3b5a\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9812b5f9066df6494994e5327049f441\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f41dc6d7c1ede5a617da0930f38e18f2\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\10bfa0a9da2a95f5030a7941ae66d34c\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7a525a8f0db8425359a1cfed405a417e\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e3bef2515017e5da3b0a14d11f490865\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9315e31641683a2b9eb61c7d17c81fbf\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e71f13e70eeeb979e628762932ddf1db\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\2a8cb013962d5af340d4d78925720520\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7232f9f8f5586e34945508796e39d5b2\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f7ecec2da7df4cc1234a3c78fc04c2f9\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\4b49f9dc04866f5a7baa51ea806c17d5\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\987bfce6bf19eda115b78249043a14fe\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\79122e4ef95d5c2d9a9a7859ad6ebe85\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\6b7e7b13b21c52946b7c59aca7948ca9\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\06e3bb9dbb8e495703a4018f98a9a2fd\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\8af772120272deaa2fa8b242adabdad6\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\da8eec9d346242e5fb25f5e7bfac5850\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\4fda04487555eb4f2f108bfb3fd7e265\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\dfc4444f0453499eff4e3322777f555c\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\02948e06a03e414c901b9afd2bc7716a\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\46eccf0f6ec131d566d65e79064c9cca\transformed\activity-ktx-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\14ec3e5224cec2c61aa7b4fcdcfd7af4\transformed\activity-compose-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\ee894fc436d4bd7d9e535feed369c23c\transformed\activity-1.8.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\4480e6be16a2a6cc2fd40a91de6894d1\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\59e4885aa81e4876e4be44daa1426def\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\df2afe565199e408849827fa5d18550f\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7241a5dfd4060b703e9d666678380651\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\809adc25cb082263577537ff213067a3\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\5ce5318a4f4dcb61526ccff7f25d2155\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9e45709fb6f479064a59e1c56c6f91e6\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\2fe5af00821d0a5df447f5accfffb174\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\94310b07c9b4289992dcfe3ccc2c14cd\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\1fbecac5dfb1e3914f6a2e53797d5340\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b12b57290cf69bd7776748a5527fea7a\transformed\security-crypto-1.1.0-alpha06\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\cd8f984c7afaee2b8d1c12f0768a7fc8\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b29fb7e3f0c4cdaadecde4fd1c40a66d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\49e7c28b7b84f92ee0a739c7b78f52f8\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f2fb8b06427ab876400648383b9acc38\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\95bf1f1ef1732a13764275843f1b1bc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\aa325396e9db68ae7b5534787b7c62aa\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:6:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:7:5-76
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:7:22-73
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:8:5-81
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:8:22-78
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:9:5-79
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:9:22-76
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:10:5-77
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:10:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:11:5-89
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:11:22-86
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:12:5-77
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:12:22-74
+uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:13:5-95
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:13:22-92
+queries
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:16:5-21:15
+intent#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:17:9-20:18
+action#android.intent.action.MAIN
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:18:13-65
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:18:21-62
+category#android.intent.category.LAUNCHER
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:19:13-73
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:19:23-70
+application
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:23:5-160:19
+INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:23:5-160:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\54058f280685b1ed1ff9a92ec93c136f\transformed\play-services-fido-20.0.1\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\54058f280685b1ed1ff9a92ec93c136f\transformed\play-services-fido-20.0.1\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\daa09fe16d081b39e982df2733c2b08e\transformed\play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\daa09fe16d081b39e982df2733c2b08e\transformed\play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f5dba3601a0cb77e45077be592afced6\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f5dba3601a0cb77e45077be592afced6\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\82f443d4ec4b2bc83d77907e26241e60\transformed\play-services-basement-18.2.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\82f443d4ec4b2bc83d77907e26241e60\transformed\play-services-basement-18.2.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f7ecec2da7df4cc1234a3c78fc04c2f9\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f7ecec2da7df4cc1234a3c78fc04c2f9\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b29fb7e3f0c4cdaadecde4fd1c40a66d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b29fb7e3f0c4cdaadecde4fd1c40a66d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\95bf1f1ef1732a13764275843f1b1bc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\95bf1f1ef1732a13764275843f1b1bc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:32:9-35
+	android:label
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:31:9-41
+	android:fullBackupContent
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:25:9-42
+	android:roundIcon
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:30:9-54
+	android:icon
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:29:9-43
+	android:allowBackup
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:24:9-36
+	android:theme
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:33:9-43
+	android:networkSecurityConfig
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:27:9-69
+	android:dataExtractionRules
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:26:9-65
+	android:usesCleartextTraffic
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:28:9-45
+activity#com.mlmvpn.scanner.MainActivity
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:35:9-47:20
+	android:launchMode
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:38:13-43
+	android:windowSoftInputMode
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:39:13-55
+	android:exported
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:37:13-36
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:36:13-59
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:40:13-43:29
+intent-filter#action:name:android.service.quicksettings.action.QS_TILE_PREFERENCES
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:44:13-46:29
+action#android.service.quicksettings.action.QS_TILE_PREFERENCES
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:45:17-99
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:45:25-96
+service#com.mlmvpn.scanner.openvpn.OpenVpnService
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:49:9-60:19
+	android:exported
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:51:13-37
+	android:permission
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:52:13-69
+	android:foregroundServiceType
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:53:13-55
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:50:13-69
+property#android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:54:13-56:68
+	android:value
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:56:17-65
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:55:17-76
+intent-filter#action:name:android.net.VpnService
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:57:13-59:29
+action#android.net.VpnService
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:58:17-65
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:58:25-62
+service#com.mlmvpn.scanner.openvpn.DnsVpnService
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:62:9-73:19
+	android:exported
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:64:13-37
+	android:permission
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:65:13-69
+	android:foregroundServiceType
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:66:13-55
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:63:13-68
+service#com.mlmvpn.scanner.mozilla.MozillaVpnService
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:75:9-86:19
+	android:exported
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:77:13-37
+	android:permission
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:78:13-69
+	android:foregroundServiceType
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:79:13-55
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:76:13-72
+service#com.mlmvpn.scanner.quick.VpnTileService
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:89:9-99:19
+	android:label
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:93:13-42
+	android:exported
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:91:13-36
+	android:permission
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:94:13-77
+	android:icon
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:92:13-59
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:90:13-67
+intent-filter#action:name:android.service.quicksettings.action.QS_TILE
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:95:13-97:29
+action#android.service.quicksettings.action.QS_TILE
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:96:17-87
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:96:25-84
+meta-data#android.service.quicksettings.TOGGLEABLE_TILE
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:98:13-108
+	android:value
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:98:85-105
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:98:24-84
+service#com.mlmvpn.scanner.quick.MozillaTileService
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:102:9-112:19
+	android:label
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:106:13-39
+	android:exported
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:104:13-36
+	android:permission
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:107:13-77
+	android:icon
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:105:13-56
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:103:13-71
+service#com.mlmvpn.scanner.urnetwork.UrnetworkCoreService
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:115:9-118:44
+	android:process
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:118:13-41
+	android:exported
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:117:13-37
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:116:13-77
+service#com.mlmvpn.scanner.urnetwork.UrnetworkVpnService
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:120:9-132:19
+	android:process
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:123:13-41
+	android:exported
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:122:13-37
+	android:permission
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:124:13-69
+	android:foregroundServiceType
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:125:13-55
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:121:13-76
+service#com.mlmvpn.scanner.quick.UrnetworkTileService
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:135:9-145:19
+	android:label
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:139:13-41
+	android:exported
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:137:13-36
+	android:permission
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:140:13-77
+	android:icon
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:138:13-58
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:136:13-73
+service#com.mlmvpn.scanner.quick.WindscribeTileService
+ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:148:9-158:19
+	android:label
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:152:13-42
+	android:exported
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:150:13-36
+	android:permission
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:153:13-77
+	android:icon
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:151:13-51
+	android:name
+		ADDED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml:149:13-74
+uses-sdk
+INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml
+INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9feefac9f072ccdd5edffe24a3c6a14f\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9feefac9f072ccdd5edffe24a3c6a14f\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\388df158e372e4a505d595f7adc95f07\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\388df158e372e4a505d595f7adc95f07\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.webkit:webkit:1.11.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\976fbf3d7c716102ffe4a4388403ac51\transformed\webkit-1.11.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.webkit:webkit:1.11.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\976fbf3d7c716102ffe4a4388403ac51\transformed\webkit-1.11.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\bd563a736bfdc9816b26559eb9ce44ea\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\bd563a736bfdc9816b26559eb9ce44ea\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\38b68de0f13cebeb4f29197100e4c5f7\transformed\play-services-auth-api-phone-18.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\38b68de0f13cebeb4f29197100e4c5f7\transformed\play-services-auth-api-phone-18.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7a6272de5c6b797007e46159a5995723\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7a6272de5c6b797007e46159a5995723\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\54058f280685b1ed1ff9a92ec93c136f\transformed\play-services-fido-20.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\54058f280685b1ed1ff9a92ec93c136f\transformed\play-services-fido-20.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\daa09fe16d081b39e982df2733c2b08e\transformed\play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\daa09fe16d081b39e982df2733c2b08e\transformed\play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f5dba3601a0cb77e45077be592afced6\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f5dba3601a0cb77e45077be592afced6\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\82f443d4ec4b2bc83d77907e26241e60\transformed\play-services-basement-18.2.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\82f443d4ec4b2bc83d77907e26241e60\transformed\play-services-basement-18.2.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\298315819f23550fd0ed660bc9dfb166\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\298315819f23550fd0ed660bc9dfb166\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\a9ce5ea914e8d7053954d8a3f549db81\transformed\material3-1.1.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3:1.1.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\a9ce5ea914e8d7053954d8a3f549db81\transformed\material3-1.1.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\d5c9a5497bf231eacfca7cc5c08b4e88\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\d5c9a5497bf231eacfca7cc5c08b4e88\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\5a7c17c8b8137c7fd8807b73af7910a2\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\5a7c17c8b8137c7fd8807b73af7910a2\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\5be453ce28734a2e4d5d8619ac0a340e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\5be453ce28734a2e4d5d8619ac0a340e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e40f18ff7c769e5a710d3ba96fc5c827\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e40f18ff7c769e5a710d3ba96fc5c827\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\51fc93f3a6c5e9b7b27b1ddf26b7099e\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\51fc93f3a6c5e9b7b27b1ddf26b7099e\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f42d3a21cef900dfbfa8428e143a3b5a\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f42d3a21cef900dfbfa8428e143a3b5a\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9812b5f9066df6494994e5327049f441\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9812b5f9066df6494994e5327049f441\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f41dc6d7c1ede5a617da0930f38e18f2\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f41dc6d7c1ede5a617da0930f38e18f2\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\10bfa0a9da2a95f5030a7941ae66d34c\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\10bfa0a9da2a95f5030a7941ae66d34c\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7a525a8f0db8425359a1cfed405a417e\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7a525a8f0db8425359a1cfed405a417e\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e3bef2515017e5da3b0a14d11f490865\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e3bef2515017e5da3b0a14d11f490865\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9315e31641683a2b9eb61c7d17c81fbf\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9315e31641683a2b9eb61c7d17c81fbf\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e71f13e70eeeb979e628762932ddf1db\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e71f13e70eeeb979e628762932ddf1db\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\2a8cb013962d5af340d4d78925720520\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\2a8cb013962d5af340d4d78925720520\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7232f9f8f5586e34945508796e39d5b2\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7232f9f8f5586e34945508796e39d5b2\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f7ecec2da7df4cc1234a3c78fc04c2f9\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f7ecec2da7df4cc1234a3c78fc04c2f9\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\4b49f9dc04866f5a7baa51ea806c17d5\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\4b49f9dc04866f5a7baa51ea806c17d5\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\987bfce6bf19eda115b78249043a14fe\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\987bfce6bf19eda115b78249043a14fe\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\79122e4ef95d5c2d9a9a7859ad6ebe85\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\79122e4ef95d5c2d9a9a7859ad6ebe85\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\6b7e7b13b21c52946b7c59aca7948ca9\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\6b7e7b13b21c52946b7c59aca7948ca9\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\06e3bb9dbb8e495703a4018f98a9a2fd\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\06e3bb9dbb8e495703a4018f98a9a2fd\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\8af772120272deaa2fa8b242adabdad6\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\8af772120272deaa2fa8b242adabdad6\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\da8eec9d346242e5fb25f5e7bfac5850\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\da8eec9d346242e5fb25f5e7bfac5850\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\4fda04487555eb4f2f108bfb3fd7e265\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\4fda04487555eb4f2f108bfb3fd7e265\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\dfc4444f0453499eff4e3322777f555c\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\dfc4444f0453499eff4e3322777f555c\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\02948e06a03e414c901b9afd2bc7716a\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\02948e06a03e414c901b9afd2bc7716a\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\46eccf0f6ec131d566d65e79064c9cca\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\46eccf0f6ec131d566d65e79064c9cca\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\14ec3e5224cec2c61aa7b4fcdcfd7af4\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\14ec3e5224cec2c61aa7b4fcdcfd7af4\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\ee894fc436d4bd7d9e535feed369c23c\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\ee894fc436d4bd7d9e535feed369c23c\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\4480e6be16a2a6cc2fd40a91de6894d1\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\4480e6be16a2a6cc2fd40a91de6894d1\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\59e4885aa81e4876e4be44daa1426def\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\59e4885aa81e4876e4be44daa1426def\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\df2afe565199e408849827fa5d18550f\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\df2afe565199e408849827fa5d18550f\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7241a5dfd4060b703e9d666678380651\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7241a5dfd4060b703e9d666678380651\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\809adc25cb082263577537ff213067a3\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\809adc25cb082263577537ff213067a3\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\5ce5318a4f4dcb61526ccff7f25d2155\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\5ce5318a4f4dcb61526ccff7f25d2155\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9e45709fb6f479064a59e1c56c6f91e6\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\9e45709fb6f479064a59e1c56c6f91e6\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\2fe5af00821d0a5df447f5accfffb174\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\2fe5af00821d0a5df447f5accfffb174\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\94310b07c9b4289992dcfe3ccc2c14cd\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\94310b07c9b4289992dcfe3ccc2c14cd\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\1fbecac5dfb1e3914f6a2e53797d5340\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\1fbecac5dfb1e3914f6a2e53797d5340\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b12b57290cf69bd7776748a5527fea7a\transformed\security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b12b57290cf69bd7776748a5527fea7a\transformed\security-crypto-1.1.0-alpha06\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\cd8f984c7afaee2b8d1c12f0768a7fc8\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\cd8f984c7afaee2b8d1c12f0768a7fc8\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b29fb7e3f0c4cdaadecde4fd1c40a66d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b29fb7e3f0c4cdaadecde4fd1c40a66d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\49e7c28b7b84f92ee0a739c7b78f52f8\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\49e7c28b7b84f92ee0a739c7b78f52f8\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f2fb8b06427ab876400648383b9acc38\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f2fb8b06427ab876400648383b9acc38\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\95bf1f1ef1732a13764275843f1b1bc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\95bf1f1ef1732a13764275843f1b1bc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\aa325396e9db68ae7b5534787b7c62aa\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\aa325396e9db68ae7b5534787b7c62aa\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from E:\games\vpn\2\TunnelBearVPN\TunnelBearVPN\app\src\main\AndroidManifest.xml
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\549b949aca9888f2a89d2945752f1a67\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\daa09fe16d081b39e982df2733c2b08e\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\daa09fe16d081b39e982df2733c2b08e\transformed\play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\daa09fe16d081b39e982df2733c2b08e\transformed\play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\daa09fe16d081b39e982df2733c2b08e\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\82f443d4ec4b2bc83d77907e26241e60\transformed\play-services-basement-18.2.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\82f443d4ec4b2bc83d77907e26241e60\transformed\play-services-basement-18.2.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\82f443d4ec4b2bc83d77907e26241e60\transformed\play-services-basement-18.2.0\AndroidManifest.xml:22:13-58
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f7ecec2da7df4cc1234a3c78fc04c2f9\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f7ecec2da7df4cc1234a3c78fc04c2f9\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\95bf1f1ef1732a13764275843f1b1bc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\95bf1f1ef1732a13764275843f1b1bc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\7b6ed8378adb7488fdc40c27d6e87ea4\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f7ecec2da7df4cc1234a3c78fc04c2f9\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f7ecec2da7df4cc1234a3c78fc04c2f9\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\f7ecec2da7df4cc1234a3c78fc04c2f9\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.tbvpn.openvpn.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.tbvpn.openvpn.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\b7f9eb5b683ae98f79fd924265f1ef16\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\AriyanDigital.ir\.gradle\caches\9.6.0\transforms\e50ea251847f08a0bc66126f959e7ef9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

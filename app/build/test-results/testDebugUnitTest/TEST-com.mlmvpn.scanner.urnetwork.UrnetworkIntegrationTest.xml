@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.mlmvpn.scanner.urnetwork.UrnetworkIntegrationTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-04T07:04:29.954Z" hostname="DESKTOP-5J9IKUH" time="0.054">
+  <properties/>
+  <testcase name="isCacheValid_respectsTtlNetworkKeyAndRespondingNodes" classname="com.mlmvpn.scanner.urnetwork.UrnetworkIntegrationTest" time="0.001"/>
+  <testcase name="dnsSanitizer_stripsIranSanctionAndPrivateDns_andProbeValidityRequiresRealProvidersWhenSignedIn" classname="com.mlmvpn.scanner.urnetwork.UrnetworkIntegrationTest" time="0.001"/>
+  <testcase name="savedAccountSummary_andAccountStore_persistSettingsAndMultipleAccounts" classname="com.mlmvpn.scanner.urnetwork.UrnetworkIntegrationTest" time="0.042"/>
+  <testcase name="ipcCommands_includeJwtLoginAndStoreHandlesWebAccounts" classname="com.mlmvpn.scanner.urnetwork.UrnetworkIntegrationTest" time="0.003"/>
+  <testcase name="availabilityCounts_andPickBestServer_handleMixedStates" classname="com.mlmvpn.scanner.urnetwork.UrnetworkIntegrationTest" time="0.001"/>
+  <testcase name="perfDefaults_andProtocolTransportRoundTrip" classname="com.mlmvpn.scanner.urnetwork.UrnetworkIntegrationTest" time="0.001"/>
+  <testcase name="tunnelConfigAndStatusSnapshot_roundTripJsonAndClampMtu" classname="com.mlmvpn.scanner.urnetwork.UrnetworkIntegrationTest" time="0.003"/>
+  <testcase name="serializeAndApplyCachedPings_roundTripPreservesLatencies" classname="com.mlmvpn.scanner.urnetwork.UrnetworkIntegrationTest" time="0.001"/>
+  <testcase name="sortLocations_pinsFavoritesFirstEvenAfterPingSorting" classname="com.mlmvpn.scanner.urnetwork.UrnetworkIntegrationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

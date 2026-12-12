@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.mlmvpn.scanner.IpCidrExclusionTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-04T07:04:29.829Z" hostname="DESKTOP-5J9IKUH" time="0.04">
+  <properties/>
+  <testcase name="isBroadIpv4Route_identifiesDefaultAndHalfDefaultRoutes" classname="com.mlmvpn.scanner.IpCidrExclusionTest" time="0.004"/>
+  <testcase name="subtractFromUpperHalf_handlesUnsigned32BitBoundaries" classname="com.mlmvpn.scanner.IpCidrExclusionTest" time="0.007"/>
+  <testcase name="prioritizeIpv4_prefersIpv4OverIpv6" classname="com.mlmvpn.scanner.IpCidrExclusionTest" time="0.0"/>
+  <testcase name="filterSafeExclusions_removesCidrCoveringProtectedVpnServerOrDns" classname="com.mlmvpn.scanner.IpCidrExclusionTest" time="0.001"/>
+  <testcase name="subtractLanAndIranFromDefaultRoute_producesDisjointSortedValidCidrs" classname="com.mlmvpn.scanner.IpCidrExclusionTest" time="0.028"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

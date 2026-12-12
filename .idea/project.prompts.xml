@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PromptTemplates">
+    <option name="builtInPromptOverrides">
+      <list>
+        <BuiltInPromptOverride>
+          <option name="groupId" value="rules" />
+          <option name="promptId" value="project" />
+          <option name="text" value="# Project Engineering Rules&#10;&#10;1. **Language &amp; Stack**: Always write idiomatic Kotlin, Jetpack Compose, and Material 3. Follow the existing architecture, naming conventions, and package structure of the project.&#10;2. **Complete Implementations Only**: Never leave placeholders, `TODO` comments, stub functions, or omitted code blocks (such as `// ... rest of code`). Every file you create or edit must be 100% complete and ready to compile.&#10;3. **Read Before Editing**: Before modifying any file, inspect the related files, imports, ViewModels, and Gradle dependencies to ensure full compatibility with the existing codebase.&#10;4. **Verify Every Change**: After completing code edits, run a Gradle build (e.g., `assembleDebug`) to verify there are no compilation errors, unresolved references, or missing imports.&#10;5. **Fix Errors Autonomously**: If the build or any test fails, read the exact error log, fix the root cause, and re-run the build until it succeeds cleanly. Do not stop or ask the user to fix build errors manually.&#10;6. **Strict Scope**: Only modify what is required to complete the requested task cleanly. Do not refactor unrelated files or remove existing working features.&#10;7. **Clear Final Report**: Only finish the task after a successful build. Summarize the exact files modified and confirm that the build passed." />
+        </BuiltInPromptOverride>
+      </list>
+    </option>
+  </component>
+</project>
