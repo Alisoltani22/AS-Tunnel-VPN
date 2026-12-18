@@ -36,6 +36,8 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
 
       - name: Install Android NDK
         run: |
@@ -73,45 +75,98 @@ jobs:
       - name: Relocate gomobile runtime namespace
         run: |
           python3 - <<'PY'
-          import os, zipfile, tempfile
+          import io, struct, zipfile
           from pathlib import Path
+
+          def patch_class(data):
+              if data[:4] != b"\\xca\\xfe\\xba\\xbe":
+                  raise ValueError("not a JVM class")
+              cp_count = struct.unpack_from(">H", data, 8)[0]
+              pos = 10
+              out = bytearray(data[:10])
+              i = 1
+              while i < cp_count:
+                  tag = data[pos]
+                  out.append(tag)
+                  pos += 1
+                  if tag == 1:
+                      length = struct.unpack_from(">H", data, pos)[0]
+                      pos += 2
+                      raw = data[pos:pos+length]
+                      pos += length
+                      for a,b in (
+                          (b"go/Seq", b"tb/Seq"),
+                          (b"go/Universe", b"tb/Universe"),
+                          (b"go.Seq", b"tb.Seq"),
+                          (b"go.Universe", b"tb.Universe"),
+                          (b"gojni", b"tbchain"),
+                      ):
+                          raw = raw.replace(a,b)
+                      out += struct.pack(">H", len(raw)) + raw
+                  elif tag in (3,4):
+                      out += data[pos:pos+4]; pos += 4
+                  elif tag in (5,6):
+                      out += data[pos:pos+8]; pos += 8
+                      i += 1
+                  elif tag in (7,8,16,19,20):
+                      out += data[pos:pos+2]; pos += 2
+                  elif tag in (9,10,11,12,17,18):
+                      out += data[pos:pos+4]; pos += 4
+                  elif tag == 15:
+                      out += data[pos:pos+3]; pos += 3
+                  else:
+                      raise ValueError(f"unknown constant-pool tag {tag}")
+                  i += 1
+              out += data[pos:]
+              return bytes(out)
 
           src = Path("out/tbchain-core-raw.aar")
           dst = Path("out/tbchain-core.aar")
-          tmp = Path("out/classes.jar")
-          with zipfile.ZipFile(src) as aar:
-              classes = aar.read("classes.jar")
-              with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as jar_out:
-                  with zipfile.ZipFile(__import__("io").BytesIO(classes)) as jar_in:
-                      for info in jar_in.infolist():
-                          data = jar_in.read(info.filename)
-                          if info.filename.endswith(".class"):
-                              data = data.replace(b"go/", b"tb/").replace(b"go.", b"tb.")
-                              data = data.replace(b"Java_go_", b"Java_tb_")
-                          name = info.filename.replace("go/", "tb/")
-                          jar_out.writestr(name, data)
+          with zipfile.ZipFile(src) as aar, zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED) as out:
+              for info in aar.infolist():
+                  name = info.filename
+                  data = aar.read(info.filename)
+                  if name == "classes.jar":
+                      with zipfile.ZipFile(io.BytesIO(data)) as jar, io.BytesIO() as buf:
+                          with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as patched:
+                              for ji in jar.infolist():
+                                  jname = ji.filename.replace("go/", "tb/")
+                                  jdata = jar.read(ji.filename)
+                                  if jname.endswith(".class"):
+                                      jdata = patch_class(jdata)
+                                  patched.writestr(jname, jdata)
+                          data = buf.getvalue()
+                  elif name == "AndroidManifest.xml":
+                      data = data.replace(b"go.libbox.gojni", b"tb.libbox.gojni")
+                  elif name == "proguard.txt":
+                      data = data.replace(b"go.**", b"tb.**")
+                  elif name.endswith(".so"):
+                      for a,b in (
+                          (b"Java_go_Seq_", b"Java_tb_Seq_"),
+                          (b"Java_go_Seq", b"Java_tb_Seq"),
+                          (b"go/Seq", b"tb/Seq"),
+                          (b"go/Universe", b"tb/Universe"),
+                          (b"go.Seq", b"tb.Seq"),
+                          (b"go.Universe", b"tb.Universe"),
+                      ):
+                          data = data.replace(a,b)
+                  out.writestr(info, data)
 
-              with zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED) as out:
-                  for info in aar.infolist():
-                      if info.filename == "classes.jar":
-                          out.write(tmp, "classes.jar")
-                          continue
-                      data = aar.read(info.filename)
-                      if info.filename.endswith(".so"):
-                          data = data.replace(b"go/Seq", b"tb/Seq")
-                          data = data.replace(b"go.Seq", b"tb.Seq")
-                          data = data.replace(b"Java_go_", b"Java_tb_")
-                      out.writestr(info.filename, data)
-
-          with zipfile.ZipFile(dst) as z:
-              assert "classes.jar" in z.namelist()
-              assert any(p.endswith("libtbchain.so") for p in z.namelist()), z.namelist()
-              jar_bytes = z.read("classes.jar")
-              with zipfile.ZipFile(__import__("io").BytesIO(jar_bytes)) as j:
-                  names = j.namelist()
-                  assert any(n.startswith("tb/Seq") for n in names), names
-                  assert not any(n.startswith("go/Seq") for n in names), names
-          print("AAR runtime relocation verified:", dst, dst.stat().st_size)
+          with zipfile.ZipFile(dst) as aar:
+              names = aar.namelist()
+              assert "classes.jar" in names
+              assert "jni/arm64-v8a/libtbchain.so" in names, names
+              with zipfile.ZipFile(io.BytesIO(aar.read("classes.jar"))) as jar:
+                  jnames = jar.namelist()
+                  assert "tb/Seq.class" in jnames, jnames
+                  assert not any(n.startswith("go/") for n in jnames), jnames
+                  seq = patch_class(jar.read("tb/Seq.class"))
+                  assert b"tbchain" in seq
+                  assert b"gojni" not in seq
+              so = aar.read("jni/arm64-v8a/libtbchain.so")
+              assert b"Java_tb_Seq_init" in so
+              assert b"Java_go_Seq_init" not in so
+          print("Relocated isolated Go runtime verified:", dst, dst.stat().st_size)
           PY
 
       - name: Add source and license attribution
