@@ -80,7 +80,7 @@ jobs:
 
           def patch_class(data):
               if data[:4] != b"\\xca\\xfe\\xba\\xbe":
-                  raise ValueError("not a JVM class")
+                  return data
               cp_count = struct.unpack_from(">H", data, 8)[0]
               pos = 10
               out = bytearray(data[:10])
