@@ -1,0 +1,143 @@
+name: Build TunnelBear Multi-Hop core
+on:
+  push:
+    branches:
+      - ai/tunnelbear-real-multihop
+    paths:
+      - .github/workflows/build-tbchain-engine.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout YPtun sing-box fork
+        uses: actions/checkout@v4
+        with:
+          repository: yanisplugg/yptun
+          ref: b2efdec3bc400474e0b5398595f5c4b541f1a77c
+          path: yptun
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Go 1.26
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.26.0'
+          check-latest: true
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android NDK
+        run: |
+          yes | sdkmanager --licenses >/dev/null
+          sdkmanager "platforms;android-35" "build-tools;35.0.0" "ndk;28.0.13004108"
+          echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
+          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/28.0.13004108" >> "$GITHUB_ENV"
+
+      - name: Install gomobile toolchain
+        run: |
+          go install github.com/sagernet/gomobile/cmd/gomobile@v0.1.12
+          go install github.com/sagernet/gomobile/cmd/gobind@v0.1.12
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+          gomobile init
+
+      - name: Build userspace OpenVPN endpoint core
+        working-directory: yptun/sing-box
+        env:
+          ANDROID_HOME: ${{ env.ANDROID_HOME }}
+          ANDROID_NDK_HOME: ${{ env.ANDROID_NDK_HOME }}
+          CGO_ENABLED: '1'
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          gomobile bind \
+            -target=android/arm,android/arm64 \
+            -androidapi 24 \
+            -javapkg=libbox \
+            -libname=tbchain \
+            -tags=with_gvisor,with_openvpn \
+            -trimpath \
+            -ldflags="-X github.com/sagernet/sing-box/constant.Version=1.14.9 -s -w -checklinkname=0" \
+            -o "$GITHUB_WORKSPACE/out/tbchain-core-raw.aar" \
+            ./experimental/libbox
+
+      - name: Relocate gomobile runtime namespace
+        run: |
+          python3 - <<'PY'
+          import os, zipfile, tempfile
+          from pathlib import Path
+
+          src = Path("out/tbchain-core-raw.aar")
+          dst = Path("out/tbchain-core.aar")
+          tmp = Path("out/classes.jar")
+          with zipfile.ZipFile(src) as aar:
+              classes = aar.read("classes.jar")
+              with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as jar_out:
+                  with zipfile.ZipFile(__import__("io").BytesIO(classes)) as jar_in:
+                      for info in jar_in.infolist():
+                          data = jar_in.read(info.filename)
+                          if info.filename.endswith(".class"):
+                              data = data.replace(b"go/", b"tb/").replace(b"go.", b"tb.")
+                              data = data.replace(b"Java_go_", b"Java_tb_")
+                          name = info.filename.replace("go/", "tb/")
+                          jar_out.writestr(name, data)
+
+              with zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED) as out:
+                  for info in aar.infolist():
+                      if info.filename == "classes.jar":
+                          out.write(tmp, "classes.jar")
+                          continue
+                      data = aar.read(info.filename)
+                      if info.filename.endswith(".so"):
+                          data = data.replace(b"go/Seq", b"tb/Seq")
+                          data = data.replace(b"go.Seq", b"tb.Seq")
+                          data = data.replace(b"Java_go_", b"Java_tb_")
+                      out.writestr(info.filename, data)
+
+          with zipfile.ZipFile(dst) as z:
+              assert "classes.jar" in z.namelist()
+              assert any(p.endswith("libtbchain.so") for p in z.namelist()), z.namelist()
+              jar_bytes = z.read("classes.jar")
+              with zipfile.ZipFile(__import__("io").BytesIO(jar_bytes)) as j:
+                  names = j.namelist()
+                  assert any(n.startswith("tb/Seq") for n in names), names
+                  assert not any(n.startswith("go/Seq") for n in names), names
+          print("AAR runtime relocation verified:", dst, dst.stat().st_size)
+          PY
+
+      - name: Add source and license attribution
+        run: |
+          cat > out/THIRD_PARTY_SOURCE.txt <<'EOF'
+          TunnelBear Multi-Hop userspace transport core
+          Source: https://github.com/yanisplugg/yptun/tree/b2efdec3bc400474e0b5398595f5c4b541f1a77c/sing-box
+          Upstream project: YPtun
+          Engine: customized sing-box with native OpenVPN client endpoints and endpoint detour chaining
+          Upstream commit: b2efdec3bc400474e0b5398595f5c4b541f1a77c
+          License: GNU GPL v3.0 (see upstream sing-box/LICENSE)
+          Local build modifies the gomobile Java runtime namespace from go.* to tb.* to avoid
+          collisions with the app's existing URnetwork Go Mobile runtime. The Go engine sources
+          and original license remain available at the source URL above.
+          EOF
+          cp yptun/sing-box/LICENSE out/SING-BOX-GPL-3.0.txt
+          cp yptun/LICENSE out/YPTUN-GPL-3.0.txt
+
+      - name: Upload Multi-Hop core
+        uses: actions/upload-artifact@v4
+        with:
+          name: tunnelbear-multihop-core
+          path: |
+            out/tbchain-core.aar
+            out/THIRD_PARTY_SOURCE.txt
+            out/SING-BOX-GPL-3.0.txt
+            out/YPTUN-GPL-3.0.txt
+          if-no-files-found: error
+          retention-days: 30
