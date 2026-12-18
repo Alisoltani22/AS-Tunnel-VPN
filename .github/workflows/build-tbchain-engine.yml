@@ -159,13 +159,14 @@ jobs:
               with zipfile.ZipFile(io.BytesIO(aar.read("classes.jar"))) as jar:
                   jnames = jar.namelist()
                   assert "tb/Seq.class" in jnames, jnames
+                  assert "tb/Universe.class" in jnames, jnames
                   assert not any(n.startswith("go/") for n in jnames), jnames
-              seq = jar.read("tb/Seq.class")
+                  seq = jar.read("tb/Seq.class")
                   assert b"tbchain" in seq
                   assert b"gojni" not in seq
-              assert b"go/Seq" not in seq and b"go/Universe" not in seq
-              universe = jar.read("tb/Universe.class")
-              assert b"go/Universe" not in universe and b"go/Seq" not in universe
+                  assert b"go/Seq" not in seq and b"go/Universe" not in seq
+                  universe = jar.read("tb/Universe.class")
+                  assert b"go/Universe" not in universe and b"go/Seq" not in universe
               so = aar.read("jni/arm64-v8a/libtbchain.so")
               assert b"Java_tb_Seq_init" in so
               assert b"Java_go_Seq_init" not in so
